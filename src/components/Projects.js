@@ -26,6 +26,8 @@ import projImg22 from "../assets/img/G3RGES_The-Movie-App.png";
 import projImg23 from "../assets/img/the-wild-oasis.png";
 
 import colorSharp2 from "../assets/img/color-sharp2.svg";
+import ranoshImg from "../assets/img/ranosh-flowers.svg";
+import bundleImg from "../assets/img/bundle-builder.svg";
 import { ProjectCard } from "./ProjectCard";
 import "animate.css";
 
@@ -115,19 +117,20 @@ export const Projects = () => {
       demo: "https://metaverse-web-pi.vercel.app/",
     },
     {
-      title: "BERRIES",
-      description: "A visually appealing landing page showcasing strawberries with smooth animations, responsive layout, and modern UI design.",
-      imgUrl: projImg14,
-      link: "https://github.com/G3RGES/strawberry-hero",
-      demo: "https://strawberries.vercel.app/",
+      title: "Ranosh Flowers",
+      description:
+        "A bilingual flower shop website with WhatsApp ordering, built for a real client with React.",
+      imgUrl: ranoshImg,
+      link: "https://github.com/G3RGES/ranosh-flowers",
+      demo: "https://ranosh-flowers.vercel.app",
     },
     {
-      title: "Doraemon",
+      title: "Bundle Builder",
       description:
-        "A fun interactive webpage inspired by Doraemon, featuring animated visuals and a playful UI built with modern frontend technologies.",
-      imgUrl: projImg15,
-      link: "https://github.com/G3RGES/doraemon",
-      demo: "https://doraemon-gilt.vercel.app/",
+        "A responsive bundle builder with live pricing, variant selection and persistent state, built with React, Context API and Tailwind.",
+      imgUrl: bundleImg,
+      link: "https://github.com/G3RGES/bundle-builder",
+      demo: "https://bundle-builder-tau-six.vercel.app",
     },
     {
       title: "Games Website",
