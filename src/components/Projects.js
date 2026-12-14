@@ -25,7 +25,7 @@ import projImg21 from "../assets/img/travel-list.png";
 import projImg22 from "../assets/img/G3RGES_The-Movie-App.png";
 import projImg23 from "../assets/img/the-wild-oasis.png";
 
-import colorSharp2 from "../assets/img/color-sharp2.png";
+import colorSharp2 from "../assets/img/color-sharp2.svg";
 import { ProjectCard } from "./ProjectCard";
 import "animate.css";
 
