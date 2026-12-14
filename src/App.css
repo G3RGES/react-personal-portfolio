@@ -682,7 +682,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   inset: 0;
   background: radial-gradient(
     circle at top,
-    rgba(138, 43, 226, 0.25),
+    rgba(30, 111, 217, 0.28),
     transparent 70%
   );
   z-index: 0;
