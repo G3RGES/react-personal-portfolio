@@ -109,14 +109,6 @@ export const Projects = () => {
   ];
   const projects3 = [
     {
-      title: "META website",
-      description:
-        "A modern metaverse-themed landing page demonstrating advanced layouts, animations, and immersive UI design concepts.",
-      imgUrl: projImg13,
-      link: "https://github.com/G3RGES/metaverse-web",
-      demo: "https://metaverse-web-pi.vercel.app/",
-    },
-    {
       title: "Ranosh Flowers",
       description:
         "A bilingual flower shop website with WhatsApp ordering, built for a real client with React.",
@@ -133,52 +125,12 @@ export const Projects = () => {
       demo: "https://bundle-builder-tau-six.vercel.app",
     },
     {
-      title: "Games Website",
+      title: "The Wild Oasis ",
       description:
-        "A modern gaming landing page with dynamic sections, smooth animations, and a responsive layout designed to showcase gaming content",
-      imgUrl: projImg16,
-      link: "https://github.com/G3RGES/gaming-website",
-      demo: "https://gaming-website-omega.vercel.app/",
-    },
-    {
-      title: "FOODIE Website",
-      description:
-        "A React-based restaurant website featuring a modern UI, responsive design, and organized sections for menu, services, and contact information.",
-      imgUrl: projImg17,
-      link: "https://github.com/G3RGES/tasty-react",
-      demo: "https://tasty-react-beta.vercel.app/",
-    },
-    {
-      title: "Fany M3ak",
-      description:
-        "Graduation project built with React, emphasizing modular architecture and modern UI/UX practices.",
-      imgUrl: projImg18,
-      link: "https://github.com/nihalsabri/GP-ITI-App",
-      demo: "https://gp-iti-website.vercel.app/",
-    },
-    {
-      title: "eat-n-split",
-      description:
-        "A React app for splitting bills with friends and tracking shared expenses, making it easy to see who owes whom.",
-      imgUrl: projImg19,
-      link: "https://github.com/G3RGES/eat-n-split",
-      demo: "https://eat-n-split-orcin-tau.vercel.app/",
-    },
-    {
-      title: "usePopcorn",
-      description:
-        "A React movie app that lets users search movies, view details, rate them, and manage a personal watched list using the OMDb API.",
-      imgUrl: projImg20,
-      link: "https://github.com/G3RGES/usepopcorn",
-      demo: "https://usepopcorn-phi-dusky.vercel.app/",
-    },
-    {
-      title: "Travel List",
-      description:
-        "A React travel checklist app that allows users to add, manage, and track items they need to pack for their trips.",
-      imgUrl: projImg21,
-      link: "https://github.com/G3RGES/travel-list",
-      demo: "https://travel-list-tau-eight.vercel.app/",
+        "A modern cabin booking website built with React and powered by Supabase, featuring cabin listings, reservation functionality, and a polished, responsive user experience.",
+      imgUrl: projImg23,
+      link: "https://github.com/G3RGES/the-wild-oasis-website",
+      demo: "https://the-wild-oasis-website-chi-lovat.vercel.app/",
     },
     {
       title: "The Movie App",
@@ -189,12 +141,60 @@ export const Projects = () => {
       demo: "https://the-movie-app-phi.vercel.app/",
     },
     {
-      title: "The Wild Oasis ",
+      title: "Fany M3ak",
       description:
-        "A modern cabin booking website built with React and powered by Supabase, featuring cabin listings, reservation functionality, and a polished, responsive user experience.",
-      imgUrl: projImg23,
-      link: "https://github.com/G3RGES/the-wild-oasis-website",
-      demo: "https://the-wild-oasis-website-chi-lovat.vercel.app/",
+        "Graduation project built with React, emphasizing modular architecture and modern UI/UX practices.",
+      imgUrl: projImg18,
+      link: "https://github.com/nihalsabri/GP-ITI-App",
+      demo: "https://gp-iti-website.vercel.app/",
+    },
+    {
+      title: "FOODIE Website",
+      description:
+        "A React-based restaurant website featuring a modern UI, responsive design, and organized sections for menu, services, and contact information.",
+      imgUrl: projImg17,
+      link: "https://github.com/G3RGES/tasty-react",
+      demo: "https://tasty-react-beta.vercel.app/",
+    },
+    {
+      title: "Games Website",
+      description:
+        "A modern gaming landing page with dynamic sections, smooth animations, and a responsive layout designed to showcase gaming content",
+      imgUrl: projImg16,
+      link: "https://github.com/G3RGES/gaming-website",
+      demo: "https://gaming-website-omega.vercel.app/",
+    },
+    {
+      title: "META website",
+      description:
+        "A modern metaverse-themed landing page demonstrating advanced layouts, animations, and immersive UI design concepts.",
+      imgUrl: projImg13,
+      link: "https://github.com/G3RGES/metaverse-web",
+      demo: "https://metaverse-web-pi.vercel.app/",
+    },
+    {
+      title: "usePopcorn",
+      description:
+        "A React movie app that lets users search movies, view details, rate them, and manage a personal watched list using the OMDb API.",
+      imgUrl: projImg20,
+      link: "https://github.com/G3RGES/usepopcorn",
+      demo: "https://usepopcorn-phi-dusky.vercel.app/",
+    },
+    {
+      title: "eat-n-split",
+      description:
+        "A React app for splitting bills with friends and tracking shared expenses, making it easy to see who owes whom.",
+      imgUrl: projImg19,
+      link: "https://github.com/G3RGES/eat-n-split",
+      demo: "https://eat-n-split-orcin-tau.vercel.app/",
+    },
+    {
+      title: "Travel List",
+      description:
+        "A React travel checklist app that allows users to add, manage, and track items they need to pack for their trips.",
+      imgUrl: projImg21,
+      link: "https://github.com/G3RGES/travel-list",
+      demo: "https://travel-list-tau-eight.vercel.app/",
     },
   ];
   return (
