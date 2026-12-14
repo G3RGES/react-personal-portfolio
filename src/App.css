@@ -873,11 +873,20 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   margin-top: 20px;
 }
 
-/* Touch devices: no hover, so keep overlay + demo buttons reachable */
+/* Touch devices: clean bottom bar with title + buttons, no clutter */
 @media (hover: none) {
-  .proj-imgbx::before { opacity: 1; }
-  .proj-overlay h4, .proj-overlay p, .tech-stack, .project-links {
+  .proj-imgbx::before {
+    opacity: 1;
+    background: linear-gradient(180deg, transparent 42%, rgba(4, 26, 56, 0.94) 82%);
+  }
+  .proj-overlay {
+    justify-content: flex-end;
+    padding: 14px;
+  }
+  .proj-overlay p, .tech-stack { display: none; }
+  .proj-overlay h4, .project-links {
     opacity: 1;
     transform: none;
   }
+  .proj-overlay h4 { font-size: 17px; margin-bottom: 8px; }
 }
