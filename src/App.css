@@ -655,7 +655,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 
 .project-btn.demo:hover {
   background: linear-gradient(135deg, #d4af37, #1e6fd9);
-  box-shadow: 0 0 15px rgba(155, 92, 255, 0.8);
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.8);
 }
 
 .background-image-right {
@@ -726,7 +726,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 
 .contact .card:hover {
   transform: translateY(-10px);
-  box-shadow: 0 20px 40px rgba(138, 43, 226, 0.6);
+  box-shadow: 0 20px 40px rgba(30, 111, 217, 0.6);
 }
 
 /* Icons */
@@ -770,7 +770,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 
 .contact .info a:hover {
   background: linear-gradient(135deg, #d4af37, #1e6fd9);
-  box-shadow: 0 0 15px rgba(155, 92, 255, 0.8);
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.8);
 }
 
 /* END CONTACT */
