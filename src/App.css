@@ -31,7 +31,7 @@ body {
   font-weight: 400;
   overflow-x: hidden;
   position: relative;
-  background-color: #121212 !important;
+  background-color: #0a0f1e !important;
   color: #fff !important;
   font-family: "Centra", sans-serif !important;
 }
@@ -103,7 +103,7 @@ nav.navbar {
 }
 nav.navbar.scrolled {
   padding: 0px 0;
-  background-color: #121212;
+  background-color: #0a0f1e;
 }
 nav.navbar a.navbar-brand {
   width: 9%;
@@ -189,7 +189,7 @@ span.navbar-text {
   transition: 0.3s ease-in-out;
 }
 .navbar-text button:hover {
-  color: #121212;
+  color: #0a0f1e;
 }
 .navbar-text button:hover::before {
   content: "";
@@ -323,7 +323,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   position: relative;
 }
 .skill-bx {
-  background: #151515;
+  background: #0d1526;
   border-radius: 64px;
   text-align: center;
   padding: 60px 50px;
@@ -406,7 +406,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   position: absolute;
   width: 0;
   height: 100%;
-  background: linear-gradient(90.21deg, #aa367c -5.91%, #4a2fbd 111.58%);
+  background: linear-gradient(90.21deg, #c9a227 -5.91%, #034694 111.58%);
   top: 0;
   left: 0;
   z-index: -1;
@@ -570,7 +570,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 
 /* Demo */
 .project-btn.demo {
-  background: linear-gradient(135deg, #7f00ff, #3f5efb);
+  background: linear-gradient(135deg, #034694, #1e6fd9);
 }
 
 .project-btn.demo:hover {
@@ -629,11 +629,11 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 
 /* Demo button */
 .project-btn.demo {
-  background: linear-gradient(135deg, #7f00ff, #3f5efb);
+  background: linear-gradient(135deg, #034694, #1e6fd9);
 }
 
 .project-btn.demo:hover {
-  background: linear-gradient(135deg, #9b5cff, #5f7cff);
+  background: linear-gradient(135deg, #d4af37, #1e6fd9);
   box-shadow: 0 0 15px rgba(155, 92, 255, 0.8);
 }
 
@@ -651,7 +651,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 .contact {
   position: relative;
   padding: 100px 0;
-  background: linear-gradient(135deg, #2b1055, #1a1a2e);
+  background: linear-gradient(135deg, #0a1a33, #0a0f1e);
   overflow: hidden;
 }
 
@@ -715,7 +715,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 
 .contact .icon i {
   font-size: 42px;
-  color: #9b5cff;
+  color: #d4af37;
 }
 
 /* Info text */
@@ -736,7 +736,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   margin-top: 8px;
   padding: 8px 18px;
   border-radius: 10px;
-  background: linear-gradient(135deg, #7f00ff, #3f5efb);
+  background: linear-gradient(135deg, #034694, #1e6fd9);
   color: #ffffff;
   font-weight: 600;
   text-decoration: none;
@@ -744,7 +744,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 }
 
 .contact .info a:hover {
-  background: linear-gradient(135deg, #9b5cff, #5f7cff);
+  background: linear-gradient(135deg, #d4af37, #1e6fd9);
   box-shadow: 0 0 15px rgba(155, 92, 255, 0.8);
 }
 
@@ -772,7 +772,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 .newsletter-bx {
   background: #ffffff;
   border-radius: 55px;
-  color: #121212;
+  color: #0a0f1e;
   padding: 85px 125px;
   margin-bottom: 80px;
   margin-top: -122px;
@@ -801,7 +801,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 }
 .new-email-bx::before {
   content: "";
-  background: linear-gradient(90.21deg, #aa367c -5.91%, #4a2fbd 111.58%);
+  background: linear-gradient(90.21deg, #c9a227 -5.91%, #034694 111.58%);
   border-radius: 20px;
   position: absolute;
   z-index: -1;
@@ -823,14 +823,14 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 }
 .new-email-bx input {
   width: 100%;
-  color: #121212;
+  color: #0a0f1e;
   font-weight: 500;
   background: transparent;
   border: 0;
   padding: 0 15px;
 }
 .new-email-bx button {
-  background: linear-gradient(90.21deg, #aa367c -5.91%, #4a2fbd 111.58%);
+  background: linear-gradient(90.21deg, #c9a227 -5.91%, #034694 111.58%);
   padding: 20px 65px;
   color: #fff;
   font-weight: 500;

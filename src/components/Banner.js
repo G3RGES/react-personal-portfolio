@@ -2,7 +2,7 @@
 /* eslint-disable react-hooks/exhaustive-deps */
 import { Col, Container, Row } from "react-bootstrap";
 import { ArrowRightCircle } from "react-bootstrap-icons";
-import headerImg from "../assets/img/header-img.svg";
+import headerImg from "../assets/img/dev-avatar.svg";
 
 import { useState, useEffect } from "react";
 import TrackVisibility from "react-on-screen";
@@ -115,7 +115,7 @@ export const Banner = () => {
                     isVisible ? "animate__animated animate__zoomIn" : ""
                   }
                 >
-                  <img src={headerImg} alt="Header_Image" />
+                  <img src={headerImg} alt="Gerges coding at his desk" className="dev-avatar" />
                 </div>
               )}
             </TrackVisibility>
