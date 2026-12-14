@@ -33,7 +33,7 @@ export const Contact = () => {
 
                     <div className="card">
                       <div className="icon">
-                        <i className="fa-brands fa-square-github"></i>
+                        <i className="fa-brands fa-github"></i>
                       </div>
                       <div className="info">
                         <h1
