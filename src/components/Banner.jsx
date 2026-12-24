@@ -1,37 +1,26 @@
 
-/* eslint-disable react-hooks/exhaustive-deps */
 import { Col, Container, Row } from "react-bootstrap";
 import { ArrowRightCircle } from "react-bootstrap-icons";
 import headerImg from "../assets/img/dev-avatar.svg";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useCallback } from "react";
 import TrackVisibility from "react-on-screen";
 import "./Banner.css"
 
-export const Banner = () => {
-  const toRotate = [
-    "Web Developer",
-    "Front-End Developer",
-    "React.js Developer",
-  ];
+const toRotate = [
+  "Web Developer",
+  "Front-End Developer",
+  "React.js Developer",
+];
 
+export const Banner = () => {
   const [loopNum, setLoopNum] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
   const [text, setText] = useState("");
-  const [delta, setDelta] = useState(300 - Math.random() * 100);
+  const [delta, setDelta] = useState(250);
   const period = 2000;
 
-  useEffect(() => {
-    let ticker = setInterval(() => {
-      tick();
-    }, delta);
-
-    return () => {
-      clearInterval(ticker);
-    };
-  }, [text]);
-
-  const tick = () => {
+  const tick = useCallback(() => {
     let i = loopNum % toRotate.length;
     let fullText = toRotate[i];
 
@@ -53,7 +42,12 @@ export const Banner = () => {
       setLoopNum(loopNum + 1);
       setDelta(500);
     }
-  };
+  }, [isDeleting, loopNum, text]);
+
+  useEffect(() => {
+    const ticker = setInterval(tick, delta);
+    return () => clearInterval(ticker);
+  }, [delta, tick]);
 
   // CV links
   const cvFileId = "1EcP_HW1ZzlplKoM77lUoWaDXL92qWAZ5";

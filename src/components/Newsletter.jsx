@@ -1,12 +1,14 @@
 import { Alert, Col, Row } from "react-bootstrap";
-import { useState, useEffect } from "react";
+import { useState } from "react";
 
 export const Newsletter = ({ onValidated, status, message }) => {
   const [email, setEmail] = useState("");
+  const [previousStatus, setPreviousStatus] = useState(status);
 
-  useEffect(() => {
-    if (status === "success") clearFields();
-  }, [status]);
+  if (status !== previousStatus) {
+    setPreviousStatus(status);
+    if (status === "success") setEmail("");
+  }
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -16,10 +18,6 @@ export const Newsletter = ({ onValidated, status, message }) => {
         EMAIL: email,
       });
   };
-  const clearFields = () => {
-    setEmail("");
-  };
-
   return (
     <Col lg={12}>
       <div className="newsletter-bx">
