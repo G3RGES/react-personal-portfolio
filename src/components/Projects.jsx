@@ -1,5 +1,5 @@
 import { Col, Container, Row } from "react-bootstrap";
-import TrackVisibility from "react-on-screen";
+import TrackVisibility from "./TrackVisibility";
 import projImg13 from "../assets/img/project-img13.png";
 import projImg16 from "../assets/img/project-img16.jpg";
 import projImg17 from "../assets/img/project-img17.jpg";

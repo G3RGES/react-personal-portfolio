@@ -4,7 +4,7 @@ import { ArrowRightCircle } from "react-bootstrap-icons";
 import headerImg from "../assets/img/dev-avatar.svg";
 
 import { useState, useEffect, useCallback } from "react";
-import TrackVisibility from "react-on-screen";
+import TrackVisibility from "./TrackVisibility";
 import "./Banner.css"
 
 const toRotate = [
